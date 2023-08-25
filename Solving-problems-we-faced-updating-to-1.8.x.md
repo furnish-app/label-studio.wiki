@@ -3,9 +3,9 @@
 2. In case the app tried to update the DB and fail, you might want to manually delete newly created indexes from the DB (see Heroku app logs for details)
 
 3. Run DB migration manually in case there are any related errors
+```bash
 readonly URI_REGEX='postgres:\/\/(.+):(.+)@(.+):(.+)\/(.+)'
 
-```bash
 [[ $DATABASE_URL =~ $URI_REGEX ]]
 export POSTGRE_USER="${BASH_REMATCH[1]}"
 export POSTGRE_PASSWORD="${BASH_REMATCH[2]}"
